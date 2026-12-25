@@ -5,14 +5,14 @@
     <version>1.0.0</version>
     <authors>MrSmarty0</authors>
     <description>Patch BstkDrv_msi5.sys and BstkVMM.dll on latest MSI5 / BlueStacks 5 (e.g. 5.22.75.6322) to unlock full external memory regions.</description>
-    <license type="file">LICENSE</license>
+    <license type="expression">MIT</license>
     <readme>README.md</readme>
     <repository type="git" url="https://github.com/MrSmarty0/BlueStack-MSI5-Driver-Patch" />
     <tags>bluestacks msi5 driver patch win32 cpp</tags>
   </metadata>
   <files>
-    <file src="x64\Release\BlueStack Driver Patch.exe" target="tools\" />
-    <file src="README.md" target="" />
-    <file src="LICENSE" target="" />
+    <file src="x64\Release\BlueStack Driver Patch.exe" target="tools\BlueStack Driver Patch.exe" />
+    <file src="README.md" target="README.md" />
+    <file src="LICENSE" target="LICENSE" />
   </files>
 </package>
