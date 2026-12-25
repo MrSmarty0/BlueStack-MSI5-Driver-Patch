@@ -1,0 +1,4 @@
+﻿#include <windows.h>
+
+101  RCDATA  "BstkDrv_msi5.sys"
+102  RCDATA  "BstkVMM.dll"
